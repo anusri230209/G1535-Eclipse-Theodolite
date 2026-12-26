@@ -12,6 +12,15 @@ export class CameraSystem {
     this.shakeIntensity = 0;
   }
 
+  reset() {
+    this.x = 0;
+    this.y = 0;
+    this.targetX = 0;
+    this.targetY = 0;
+    this.shakeTime = 0;
+    this.shakeIntensity = 0;
+  }
+
   shake(intensity = 6, duration = 0.35) {
     this.shakeIntensity = Math.max(this.shakeIntensity, intensity);
     this.shakeTime = Math.max(this.shakeTime, duration);
