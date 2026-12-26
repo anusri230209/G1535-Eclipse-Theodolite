@@ -7,6 +7,10 @@ export class ParticleSystem {
     this.particles = [];
   }
 
+  clear() {
+    this.particles.length = 0;
+  }
+
   spawnAmbientDust(count = 45) {
     for (let i = 0; i < count; i++) {
       this.particles.push({
