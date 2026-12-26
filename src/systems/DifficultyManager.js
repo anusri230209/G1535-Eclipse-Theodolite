@@ -37,6 +37,10 @@ export class DifficultyManager {
     if (DIFFICULTY_PRESETS[key]) this.mode = key;
   }
 
+  getMode() {
+    return this.mode;
+  }
+
   getPreset() {
     return DIFFICULTY_PRESETS[this.mode];
   }
