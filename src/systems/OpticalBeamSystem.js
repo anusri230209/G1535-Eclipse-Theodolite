@@ -29,7 +29,7 @@ export class OpticalBeamSystem {
       // Directional hint for player clarity
       if (theo.alignmentAccuracy < 90) {
         const aimHigher = theo.facing === 1 ? signedDiff < 0 : signedDiff > 0;
-        theo.aimHint = aimHigher ? 'AIM HIGHER ▲ (W)' : 'AIM LOWER ▼ (S)';
+        theo.aimHint = aimHigher ? 'AIM HIGHER ▲ (W/↑)' : 'AIM LOWER ▼ (S/↓)';
       } else {
         theo.aimHint = '';
       }
