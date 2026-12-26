@@ -116,6 +116,7 @@ class GameEngine {
       this.audio.toggleMute();
     }
     if (this.input.wasPressed('KeyR') && (this.state === 'PLAYING' || this.state === 'FAILURE')) {
+      this.challenges.recordRestart();
       this.startLevel(this.currentLevelId);
       return;
     }
