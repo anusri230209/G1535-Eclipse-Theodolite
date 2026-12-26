@@ -35,6 +35,10 @@ export class AudioManager {
     }
   }
 
+  isMuted() {
+    return this.muted;
+  }
+
   toggleMute() {
     this.muted = !this.muted;
     if (this.masterGain) {
