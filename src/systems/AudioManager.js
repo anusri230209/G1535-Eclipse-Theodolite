@@ -28,7 +28,8 @@ export class AudioManager {
   }
 
   setVolume(val) {
-    this.volume = Math.max(0, Math.min(1, val));
+    const num = Number.isFinite(val) ? val : 0;
+    this.volume = Math.max(0, Math.min(1, num));
     if (this.masterGain) {
       this.masterGain.gain.value = this.muted ? 0 : this.volume;
     }
