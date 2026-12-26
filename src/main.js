@@ -49,6 +49,7 @@ class GameEngine {
   }
 
   async init() {
+    if (!this.canvas || !this.ctx) return;
     await this.assets.loadAll();
     this.particles.spawnAmbientDust(45);
     this.toMenu();
