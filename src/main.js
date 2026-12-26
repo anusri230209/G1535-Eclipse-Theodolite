@@ -142,10 +142,10 @@ class GameEngine {
     const precision = this.input.isDown('ShiftLeft') || this.input.isDown('ShiftRight');
     let dH = 0;
     let dV = 0;
-    if (this.input.isDown('KeyA')) dH -= 1;
-    if (this.input.isDown('KeyD')) dH += 1;
-    if (this.input.isDown('KeyW')) dV -= 1;
-    if (this.input.isDown('KeyS')) dV += 1;
+    if (this.input.isDown('KeyA') || this.input.isDown('ArrowLeft')) dH -= 1;
+    if (this.input.isDown('KeyD') || this.input.isDown('ArrowRight')) dH += 1;
+    if (this.input.isDown('KeyW') || this.input.isDown('ArrowUp')) dV -= 1;
+    if (this.input.isDown('KeyS') || this.input.isDown('ArrowDown')) dV += 1;
 
     let moved = 0;
     if (dH !== 0 || dV !== 0) {
