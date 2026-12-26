@@ -7,6 +7,10 @@ import { ShadowSystem } from '../systems/ShadowSystem.js';
  * Defines Level 1 (Observatory Training Chamber) and Level 2 (The Eclipse Chamber).
  */
 export class LevelManager {
+  static getTotalLevels() {
+    return 2;
+  }
+
   static createLevel(levelId) {
     if (levelId === 1) {
       return {
