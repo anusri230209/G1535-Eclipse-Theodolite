@@ -25,6 +25,7 @@ export class ParticleSystem {
   }
 
   emit(x, y, { count = 6, color = '#ffd978', speed = 60, size = 2.5, life = 0.6, type = 'spark' } = {}) {
+    if (this.particles.length > 400) return;
     for (let i = 0; i < count; i++) {
       const angle = Math.random() * Math.PI * 2;
       const spd = (0.3 + Math.random() * 0.7) * speed;
