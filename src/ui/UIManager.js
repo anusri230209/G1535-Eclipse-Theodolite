@@ -30,10 +30,10 @@ export class UIManager {
         <h1 class="font-display" style="font-size:46px; font-weight:900; color:#f7e7c0; text-shadow:0 2px 18px rgba(212,175,55,0.35); margin-bottom:4px;">G1535</h1>
         <div class="font-lore" style="font-size:24px; font-style:italic; color:#9cd8e8; margin-bottom:28px;">Eclipse Theodolite</div>
         <div style="display:flex; flex-direction:column; gap:10px; width:260px; margin:0 auto;">
-          <button id="btn-start" class="menu-btn primary">Start Expedition</button>
-          <button id="btn-levels" class="menu-btn">Select Chamber</button>
-          <button id="btn-how" class="menu-btn">How to Play</button>
-          <button id="btn-settings" class="menu-btn">Audio & Settings</button>
+          <button id="btn-start" class="menu-btn primary" aria-label="Start Expedition">Start Expedition</button>
+          <button id="btn-levels" class="menu-btn" aria-label="Select Chamber">Select Chamber</button>
+          <button id="btn-how" class="menu-btn" aria-label="How to Play">How to Play</button>
+          <button id="btn-settings" class="menu-btn" aria-label="Audio and Settings">Audio & Settings</button>
         </div>
       </div>
     `;
