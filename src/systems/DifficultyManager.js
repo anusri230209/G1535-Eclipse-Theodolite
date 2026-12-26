@@ -33,7 +33,8 @@ export class DifficultyManager {
   }
 
   setMode(mode) {
-    if (DIFFICULTY_PRESETS[mode]) this.mode = mode;
+    const key = String(mode).toUpperCase();
+    if (DIFFICULTY_PRESETS[key]) this.mode = key;
   }
 
   getPreset() {
