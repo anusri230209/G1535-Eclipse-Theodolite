@@ -29,6 +29,10 @@ export class AssetManager {
     this.ready = true;
   }
 
+  has(key) {
+    return this.sprites.has(key);
+  }
+
   _loadImage(src) {
     return new Promise((resolve) => {
       const img = new Image();
