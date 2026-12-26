@@ -10,7 +10,8 @@ export class EnvironmentRenderer {
     if (bgImg) {
       // Render illustrated 2.5D background with subtle parallax
       const px = cameraOffset.x * 0.12;
-      ctx.drawImage(bgImg, px - 24, -12, 1328, 744);
+      const py = cameraOffset.y * 0.08;
+      ctx.drawImage(bgImg, px - 24, py - 12, 1328, 744);
       // Soft atmospheric vignette for gameplay readability
       const vig = ctx.createLinearGradient(0, 0, 0, 720);
       vig.addColorStop(0, 'rgba(6, 9, 18, 0.25)');
