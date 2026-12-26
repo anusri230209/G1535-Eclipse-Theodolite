@@ -107,8 +107,11 @@ class GameEngine {
       return;
     }
 
-    if (this.input.wasPressed('Escape')) {
+    if (this.input.wasPressed('Escape') || this.input.wasPressed('KeyP')) {
       if (this.state === 'PLAYING' || this.state === 'PAUSED') this.togglePause();
+    }
+    if (this.input.wasPressed('KeyM')) {
+      this.audio.toggleMute();
     }
     if (this.input.wasPressed('KeyR') && (this.state === 'PLAYING' || this.state === 'FAILURE')) {
       this.startLevel(this.currentLevelId);
