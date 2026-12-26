@@ -38,6 +38,10 @@ html, body {
   cursor: crosshair;
 }
 
+#game-canvas:focus {
+  outline: none;
+}
+
 #ui-layer {
   position: absolute;
   inset: 0;
