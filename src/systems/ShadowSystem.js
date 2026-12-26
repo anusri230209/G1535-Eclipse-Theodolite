@@ -36,6 +36,11 @@ export class ShadowSystem {
     }
   }
 
+  isInUmbra(x) {
+    if (!this.enabled) return false;
+    return Math.abs(x - this.shadowX) < this.umbraWidth * 0.5;
+  }
+
   getVisibilityAt(x) {
     if (!this.enabled) return 1;
     const dist = Math.abs(x - this.shadowX);
