@@ -75,6 +75,7 @@ export class Theodolite {
     if (this.locked) return 0;
     const dx = worldX - this.pivotX;
     const dy = worldY - this.pivotY;
+    if (Math.hypot(dx, dy) < 8) return 0;
     let angleDeg = (Math.atan2(dy, Math.abs(dx)) * 180) / Math.PI;
     angleDeg = Math.max(-42, Math.min(28, angleDeg));
     const moved = Math.abs(angleDeg - this.verticalAngle);
