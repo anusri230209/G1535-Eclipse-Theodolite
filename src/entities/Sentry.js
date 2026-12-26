@@ -21,7 +21,7 @@ export class Sentry {
   }
 
   hearNoise(noiseX, noiseY, intensity, audio) {
-    if (intensity <= 0.05) return;
+    if (this.state === 'detected' || intensity <= 0.05) return;
     const dist = Math.hypot(noiseX - this.x, noiseY - this.y);
     if (dist > this.hearingRadius * (0.5 + intensity * 0.8)) return;
 
