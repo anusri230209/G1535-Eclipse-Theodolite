@@ -4,6 +4,10 @@
  * a theodolite's beam aligns with its optical receiver.
  */
 export class LaserBridgeSystem {
+  areAllStable(bridges) {
+    return bridges.length > 0 && bridges.every((b) => b.stable);
+  }
+
   update(dt, theodolites, bridges, particles, audio, camera) {
     for (const bridge of bridges) {
       const theo = theodolites.find((t) => t.id === bridge.theodoliteId);
