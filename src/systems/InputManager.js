@@ -36,6 +36,7 @@ export class InputManager {
     };
 
     this._onMouseDown = (e) => {
+      if (e.button !== 0) return;
       const pt = this._toVirtual(e.clientX, e.clientY);
       this.mouse.x = pt.x;
       this.mouse.y = pt.y;
@@ -46,6 +47,7 @@ export class InputManager {
     };
 
     this._onMouseUp = (e) => {
+      if (e.button !== 0) return;
       const pt = this._toVirtual(e.clientX, e.clientY);
       this.mouse.x = pt.x;
       this.mouse.y = pt.y;
