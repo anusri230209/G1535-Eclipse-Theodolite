@@ -63,6 +63,7 @@ class GameEngine {
 
   startLevel(levelId) {
     this.audio.init();
+    this.camera.reset();
     this.currentLevelId = levelId;
     this.level = LevelManager.createLevel(levelId);
     this.activeTheoIndex = 0;
